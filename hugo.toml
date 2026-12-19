@@ -1,8 +1,8 @@
 # Main settings file for the site. Hugo reads this first to learn the
 # site's name, its web address, and how page addresses (URLs) are built.
 
-# Placeholder: replace with the real address before going live.
-baseURL = 'https://example.org/'
+# The site's address. Change this when the custom domain is connected.
+baseURL = 'https://rouxdaar.github.io/'
 locale = 'en-us'
 # Placeholder site name.
 title = 'Site Title'
