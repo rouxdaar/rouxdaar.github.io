@@ -1,0 +1,12 @@
+# Files Git should ignore: things Hugo or other tools generate automatically.
+
+# Hugo's build output and caches (recreated on every build)
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Obsidian's personal app settings
+.obsidian/
+
+# macOS folder metadata
+.DS_Store

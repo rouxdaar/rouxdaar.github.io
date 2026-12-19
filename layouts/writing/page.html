@@ -1,0 +1,16 @@
+{{- /* A single writing post: title, date, status, tags, then the text. */ -}}
+{{ define "head" }}
+  <link rel="stylesheet" href="{{ "css/writing.css" | relURL }}">
+{{ end }}
+
+{{ define "main" }}
+  <article>
+    <h1>{{ .Title }}</h1>
+    <p>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{ with .Params.status }}· {{ . }}{{ end }}
+    </p>
+    {{ with .Params.tags }}<p>Tags: {{ delimit . ", " }}</p>{{ end }}
+    {{ .Content }}
+  </article>
+{{ end }}

@@ -1,0 +1,9 @@
+{{- /* Homepage: a bare placeholder for now. Loads home.css and home.js. */ -}}
+{{ define "head" }}
+  <link rel="stylesheet" href="{{ "css/home.css" | relURL }}">
+  <script type="module" src="{{ "js/home.js" | relURL }}"></script>
+{{ end }}
+
+{{ define "main" }}
+  <h1>{{ site.Title }}</h1>
+{{ end }}

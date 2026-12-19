@@ -1,0 +1,16 @@
+{{- /* The /work/ page: a plain list of all projects, newest year first. */ -}}
+{{ define "head" }}
+  <link rel="stylesheet" href="{{ "css/work.css" | relURL }}">
+{{ end }}
+
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  <ul>
+    {{ range sort .Pages "Params.year" "desc" }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ .Params.year }}
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

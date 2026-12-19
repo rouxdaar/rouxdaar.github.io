@@ -1,0 +1,16 @@
+{{- /* The /writing/ page: a plain list of all posts, newest first. */ -}}
+{{ define "head" }}
+  <link rel="stylesheet" href="{{ "css/writing.css" | relURL }}">
+{{ end }}
+
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  <ul>
+    {{ range .Pages.ByDate.Reverse }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

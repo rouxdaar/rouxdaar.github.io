@@ -1,0 +1,18 @@
+# Main settings file for the site. Hugo reads this first to learn the
+# site's name, its web address, and how page addresses (URLs) are built.
+
+# Placeholder: replace with the real address before going live.
+baseURL = 'https://example.org/'
+locale = 'en-us'
+# Placeholder site name.
+title = 'Site Title'
+
+# Turn off Hugo's automatic tag pages (/tags/...). Tags still work as
+# frontmatter data; we just don't publish extra pages for them yet.
+disableKinds = ['taxonomy', 'term']
+
+# Page addresses (ARCHITECTURE.md Rule 3): the file or folder name is the
+# slug, with no dates. Example: content/writing/my-post.md -> /writing/my-post/
+[permalinks.page]
+  writing = '/writing/:contentbasename/'
+  work = '/work/:contentbasename/'

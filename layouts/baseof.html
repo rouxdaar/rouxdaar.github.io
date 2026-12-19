@@ -1,0 +1,26 @@
+{{- /* Base page shell: the outer HTML that every page shares (head, CSS, nav).
+Other templates fill in the "head" and "main" blocks below. */ -}}
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  {{- /* CSS load order (Rule 5): tokens, base, then the section's own file. */}}
+  <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/base.css" | relURL }}">
+  {{- block "head" . }}{{ end }}
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="{{ "/" | relURL }}">Home</a>
+      <a href="{{ "writing/" | relURL }}">Writing</a>
+      <a href="{{ "work/" | relURL }}">Work</a>
+    </nav>
+  </header>
+  <main>
+    {{- block "main" . }}{{ end }}
+  </main>
+</body>
+</html>

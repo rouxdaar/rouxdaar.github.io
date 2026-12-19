@@ -1,0 +1,16 @@
+{{- /* A single work project: title, year, role, cover image, then the text. */ -}}
+{{ define "head" }}
+  <link rel="stylesheet" href="{{ "css/work.css" | relURL }}">
+{{ end }}
+
+{{ define "main" }}
+  <article>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.year }}{{ with .Params.role }} · {{ . }}{{ end }}</p>
+    {{- /* The cover is an image file in the same folder as this project. */}}
+    {{ with .Params.cover }}
+      {{ with $.Resources.Get . }}<img src="{{ .RelPermalink }}" alt="">{{ end }}
+    {{ end }}
+    {{ .Content }}
+  </article>
+{{ end }}

@@ -1,0 +1,10 @@
+/* Design tokens: the ONLY place raw values (colors, sizes, spacing, widths)
+   live, as CSS variables. Every other CSS file uses these. Placeholders for now. */
+
+:root {
+  --color-text: #111111;
+  --color-background: #ffffff;
+  --font-size-base: 1rem;
+  --space-1: 1rem;
+  --width-content: 40rem;
+}
