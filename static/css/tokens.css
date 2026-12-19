@@ -7,4 +7,6 @@
   --font-size-base: 1rem;
   --space-1: 1rem;
   --width-content: 40rem;
+  /* Tallest an image may be: 80% of the browser window's height. */
+  --image-max-height: 80vh;
 }

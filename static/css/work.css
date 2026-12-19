@@ -1,2 +1,12 @@
 /* Styles for the work section only (/work/ and its projects).
-   Uses only variables from tokens.css. Empty for now. */
+   Uses only variables from tokens.css. */
+
+/* Images in a project shrink to fit the window: never taller than
+   --image-max-height, never wider than the page, and never stretched. */
+article img {
+  display: block;
+  max-width: 100%;
+  max-height: var(--image-max-height);
+  width: auto;
+  height: auto;
+}
