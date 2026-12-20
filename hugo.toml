@@ -2,7 +2,7 @@
 # site's name, its web address, and how page addresses (URLs) are built.
 
 # The site's address on the web.
-baseURL = 'https://bedadala.com/'
+baseURL = 'https://www.bedadala.com/'
 locale = 'en-us'
 # Placeholder site name.
 title = 'Site Title'
